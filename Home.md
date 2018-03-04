@@ -1,4 +1,4 @@
-# The Ominous Dark 3.0 Modlist:
+# The-Ominous-Dark-3.0
 
 * Actually Additions
 * AE2Stuff
@@ -124,6 +124,7 @@
 * Pam's Clayspawn
 * Pam's Harvestcraft
 * Pam's Weee Flowers
+* Placebo (L) [Wither Skeleton Tweaks]
 * PlusTiC
 * Portalgun
 * Pressure Pipes
@@ -163,6 +164,7 @@
 * Waila Harvestability
 * Wawla
 * Weiss Albedo
+* Wither Skeleton Tweaks
 * Wizardry
 * Xnet
 * Xtones
